@@ -265,12 +265,12 @@
 
       <div class="fields">
         <label>
-          <span>Kills before attack</span>
+          <span>Enemy Kills before attack</span>
           <input bind:value={killsBefore} placeholder="Example: 1M" />
         </label>
 
         <label>
-          <span>Kills after attack</span>
+          <span>Enemy Kills after attack</span>
           <input bind:value={killsAfter} placeholder="Example: 1.01M" />
         </label>
 
@@ -296,9 +296,7 @@
           </label>
         </div>
 
-        <div class="info-message">
-          Formula: (attacking troops ÷ estimated reinforcement kill credit) × known allied reinforcements. Reinforcement kill credit = attacking troops − target kill increase.
-        </div>
+        
       </div>
 
       {#if error}
