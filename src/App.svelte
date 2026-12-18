@@ -352,7 +352,7 @@
         </div>
       {/if}
       <p class="disclaimer">
-        Estimate uses reinforcement-attributed kills = attacking march − target kill increase, then scales the known allied reinforcement count by attacking march ÷ reinforcement-attributed kills. It assumes the kill split is proportional to troop counts; troop tier, composition, and battle modifiers can affect accuracy. The low and high values allow about 30% error on the leftover gap, because small kill changes swing the result a lot.
+        It assumes the kill split is proportional to troop counts; troop tier, composition, and battle modifiers can affect accuracy. The low and high values allow about 30% error on the leftover gap, because small kill changes swing the result a lot.
       </p>
     </section>
 
